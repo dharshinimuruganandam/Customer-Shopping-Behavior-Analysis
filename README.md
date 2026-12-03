@@ -76,9 +76,12 @@ Developed an interactive Power BI dashboard to analyze customer shopping behavio
 - Interactive filters for Gender, Category, Subscription Status, and Shipping Type
 
 **Dashboard Preview:**
+
 ### Dashboard Preview
 
-![Customer Behavior Dashboard](/customer_behavior_dashboard.pngpowerbi)
+[![Customer Behavior Dashboard](powerbi/customer_behavior_dashboard.png)](powerbi/customer_behavior_dashboard.png)
+
+Click the dashboard image to view it in full size.
 
 
 
