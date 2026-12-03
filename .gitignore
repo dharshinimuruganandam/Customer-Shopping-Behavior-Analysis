@@ -1,0 +1,22 @@
+
+# Private database credentials
+.env
+.env.*
+
+# Allow example configuration
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Backup notebooks
+*_backup.ipynb
+*.bak
+
+# Windows files
+desktop.ini
+Thumbs.db
